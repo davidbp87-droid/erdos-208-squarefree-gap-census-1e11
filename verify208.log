@@ -1,0 +1,5 @@
+verify208: PASS
+verify208: negative control count+1 correctly rejected
+verify208: negative control gapcount correctly rejected
+verify208: negative control firstocc correctly rejected
+verify208: ALL PASS
